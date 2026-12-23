@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat with Aeterna Tech Labs on WhatsApp</title>
+<meta name="description" content="Tell us what you need and message Aeterna Tech Labs on WhatsApp.">
+<style>
+:root{
+  --navy:#071A32; --navy-2:#0B2342; --gold:#E8B83F; --ink:#1B2433; --slate:#566274;
+  --mist:#F4F6FA; --line:#DDE3EC; --wa:#1FA855; --wa-dark:#168A44;
+  --serif:Georgia,"Times New Roman",serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--sans);line-height:1.5}
+a{color:var(--navy-2)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+/* LOGO: replace this text block with <img src="logo.png" alt="Aeterna Tech Labs" height="32"> using the original logo file */
+.brand{font-family:var(--serif);font-weight:bold;letter-spacing:.28em;font-size:17px;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-weight:normal;letter-spacing:.34em;font-size:9px;color:var(--gold);margin-top:5px}
+header a.site{color:#C9D3E0;font-size:14px;text-decoration:none}
+header a.site:hover{color:#fff;text-decoration:underline}
+.hero{background:var(--navy);color:#fff;padding:36px 0 64px;border-bottom:4px solid var(--gold)}
+h1{font-family:var(--serif);font-size:clamp(28px,5.4vw,46px);line-height:1.15;margin:0 0 14px;max-width:16em}
+.hero p{margin:0;color:#C9D3E0;font-size:17px;max-width:32em}
+main{margin-top:-36px;padding-bottom:48px}
+.card{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(7,26,50,.12);padding:24px;display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:820px){.card{grid-template-columns:1.1fr .9fr;padding:32px;gap:40px}}
+h2{font-family:var(--serif);font-size:20px;line-height:1.25;margin:0 0 12px;color:var(--navy)}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font-family:var(--serif);font-size:20px;font-weight:bold;color:var(--navy);margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:11px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:15px;background:#fff;cursor:pointer;min-height:44px;transition:background .15s,border-color .15s}
+.chip span:hover{border-color:var(--navy-2)}
+.chip input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+label.field{display:block;font-size:15px;color:var(--slate);margin-bottom:6px}
+input[type=text]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;color:var(--ink)}
+input[type=text]:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--navy-2)}
+/* chat preview */
+.preview{background:#E7EEF7;border-radius:14px;padding:18px;align-self:start}
+.preview .cap{font-size:13px;color:var(--slate);margin:0 0 10px}
+.bubble{background:#D9FDD3;border-radius:12px 12px 2px 12px;padding:12px 14px;font-size:15px;line-height:1.45;color:#111B21;margin-left:auto;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.08);word-wrap:break-word}
+.bubble .to{display:block;font-size:12px;color:#54656F;margin-top:6px;text-align:right}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px;background:var(--wa);color:#fff;text-decoration:none;font-weight:bold;font-size:17px;padding:16px 18px;border-radius:12px;min-height:56px;transition:background .15s}
+.cta:hover{background:var(--wa-dark)}
+.cta:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cta svg{width:24px;height:24px;flex:none}
+.note{font-size:13px;color:var(--slate);margin:10px 0 0;text-align:center}
+.alt{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:15px;color:var(--slate)}
+.alt a{font-weight:bold}
+footer{background:var(--navy);color:#A9B8CC;font-size:13px;padding:22px 0}
+footer a{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">AETERNA<small>TECH LABS</small></div>
+    <a class="site" href="https://www.aeternatechlabs.com">aeternatechlabs.com</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Tell us what you need. We'll continue on WhatsApp.</h1>
+    <p>Choose a topic, check the message below, and tap the green button. WhatsApp opens with it ready to send.</p>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <div class="card">
+      <div>
+        <fieldset>
+          <legend>What would you like to discuss?</legend>
+          <div class="chips" id="chips">
+            <label class="chip"><input type="radio" name="topic" value="a new website or web application"><span>Website or web app</span></label>
+            <label class="chip"><input type="radio" name="topic" value="custom software, CRM or HRMS development"><span>Software, CRM or HRMS</span></label>
+            <label class="chip"><input type="radio" name="topic" value="digital marketing, SEO or ads"><span>Digital marketing</span></label>
+            <label class="chip"><input type="radio" name="topic" value="business process or AI automation"><span>Automation</span></label>
+            <label class="chip"><input type="radio" name="topic" value="my business requirements" checked><span>Not sure yet</span></label>
+          </div>
+        </fieldset>
+        <label class="field" for="biz">Your business name (optional)</label>
+        <input type="text" id="biz" autocomplete="organization" placeholder="For example, Sharma Logistics">
+
+        <div class="alt">
+          Prefer another way? <a href="tel:+919620177700">Call +91 96201 77700</a> or
+          <a href="mailto:info@aeternatechlabs.com?subject=15-minute%20discussion%20with%20Aeterna%20Tech%20Labs">email info@aeternatechlabs.com</a>.
+        </div>
+      </div>
+
+      <div>
+        <div class="preview" aria-live="polite">
+          <p class="cap">This message will be ready in WhatsApp:</p>
+          <div class="bubble"><span id="msg"></span><span class="to">to Aeterna Tech Labs</span></div>
+        </div>
+        <a class="cta" id="wa" href="https://wa.me/919620177700" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+          Open WhatsApp
+        </a>
+        <p class="note">Opens WhatsApp on +91 96201 77700. You can edit the message before sending.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; Aeterna Tech Labs, Bengaluru &nbsp;|&nbsp; <a href="https://www.aeternatechlabs.com">www.aeternatechlabs.com</a> &nbsp;|&nbsp; <a href="mailto:info@aeternatechlabs.com">info@aeternatechlabs.com</a></div>
+</footer>
+
+<script>
+(function(){
+  var PHONE="919620177700";
+  var msgEl=document.getElementById("msg"), link=document.getElementById("wa"), biz=document.getElementById("biz");
+  function text(){
+    var topic=document.querySelector('input[name="topic"]:checked').value;
+    var b=biz.value.trim();
+    return "Hi Aeterna Tech Labs, I'd like to discuss "+topic+"."+(b?" My business is "+b+".":"")+" A good time for a 15-minute call is: ";
+  }
+  function update(){
+    var t=text();
+    msgEl.textContent=t;
+    link.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(t);
+  }
+  document.getElementById("chips").addEventListener("change",update);
+  biz.addEventListener("input",update);
+  update();
+})();
+</script>
+</body>
+</html>
